@@ -2533,7 +2533,7 @@ __metadata:
     "@typescript-eslint/parser": ^5.9.0
     csvtojson: ^2.0.10
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -2571,7 +2571,7 @@ __metadata:
     "@typescript-eslint/parser": ^5.9.0
     cors: ^2.8.5
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     express: ^4.17.1
@@ -2611,7 +2611,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^5.9.0
     "@typescript-eslint/parser": ^5.9.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -2645,7 +2645,7 @@ __metadata:
     aws-sdk-mock: ^5.1.0
     csvtojson: ^2.0.10
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -2684,7 +2684,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^5.9.0
     "@typescript-eslint/parser": ^5.9.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -2727,7 +2727,7 @@ __metadata:
     csvtojson: ^2.0.10
     dotenv: ^16.0.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     fs-extra: ^10.0.0
@@ -2783,7 +2783,7 @@ __metadata:
     concurrently: ^7.0.0
     copyfiles: ^2.4.1
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     express: ^4.17.1
@@ -2822,7 +2822,7 @@ __metadata:
     "@typescript-eslint/parser": ^5.9.0
     dotenv: ^16.0.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -2853,7 +2853,7 @@ __metadata:
     "@typescript-eslint/parser": ^5.9.0
     aws-sdk: ^2.910.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -2884,7 +2884,7 @@ __metadata:
     chalk: ^4.1.1
     commander: ^10.0.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     fs-extra: ^10.0.0
@@ -2920,7 +2920,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^5.9.0
     "@typescript-eslint/parser": ^5.9.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     google-gax: ^2.29.0
@@ -2947,7 +2947,7 @@ __metadata:
     "@testing-library/testcafe": ^5.0.0
     concurrently: ^7.0.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-testcafe: ^0.2.1
     lint-staged: ^12.1.7
@@ -2970,7 +2970,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^5.9.0
     "@typescript-eslint/parser": ^5.9.0
     eslint: ^8.6.0
-    eslint-config-prettier: ^8.3.0
+    eslint-config-prettier: ^10.1.8
     eslint-plugin-prettier: ^4.0.0
     eslint-plugin-unused-imports: ^2.0.0
     jest: ^27.4.7
@@ -11662,14 +11662,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^8.3.0":
-  version: 8.5.0
-  resolution: "eslint-config-prettier@npm:8.5.0"
+"eslint-config-prettier@npm:^10.1.8":
+  version: 10.1.8
+  resolution: "eslint-config-prettier@npm:10.1.8"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 0d0f5c32e7a0ad91249467ce71ca92394ccd343178277d318baf32063b79ea90216f4c81d1065d60f96366fdc60f151d4d68ae7811a58bd37228b84c2083f893
+  checksum: 9140e19f78f0dbc888b160bb72b85f8043bada7b12a548faa56cea0ba74f8ef16653250ffd014d85d9a376a88c4941c96a3cdc9d39a07eb3def6967166635bd8
   languageName: node
   linkType: hard
 
