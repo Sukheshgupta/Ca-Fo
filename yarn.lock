@@ -2722,7 +2722,7 @@ __metadata:
     aws-sdk: ^2.910.0
     aws-sdk-mock: ^5.1.0
     cli-table: ^0.3.6
-    commander: ^10.0.0
+    commander: ^14.0.1
     csv-writer: ^1.6.0
     csvtojson: ^2.0.10
     dotenv: ^16.0.0
@@ -2882,7 +2882,7 @@ __metadata:
     "@typescript-eslint/eslint-plugin": ^5.9.0
     "@typescript-eslint/parser": ^5.9.0
     chalk: ^4.1.1
-    commander: ^10.0.0
+    commander: ^14.0.1
     eslint: ^8.6.0
     eslint-config-prettier: ^8.3.0
     eslint-plugin-prettier: ^4.0.0
@@ -9634,10 +9634,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "commander@npm:10.0.0"
-  checksum: 9f6495651f878213005ac744dd87a85fa3d9f2b8b90d1c19d0866d666bda7f735adfd7c2f10dfff345782e2f80ea258f98bb4efcef58e4e502f25f883940acfd
+"commander@npm:^14.0.1":
+  version: 14.0.1
+  resolution: "commander@npm:14.0.1"
+  checksum: a072b714e73a69cc85e68f588a3c910f330e5b31861fe1f9abc9312e81bdca193676fc1fea99f739b4237ee903751fb20b4adcdd409ec4c4df0964792e9daa47
   languageName: node
   linkType: hard
 
